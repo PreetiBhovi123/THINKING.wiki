@@ -1,0 +1,3 @@
+![](https://parade.com/.image/ar_1:1%2Cc_fill%2Ccs_srgb%2Cfl_progressive%2Cq_auto:good%2Cw_120/MTkzNDUwNjE5NzUzNzM1Mzk2/snow-quotes.jpg)
+![](https://nsidc.org/sites/default/files/images/After%20a%20snow%20storm%2C%20the%20sun%20emerged%20revealing%20this%20beautiful%20scene%20on%20Cedar%20River%20Road%20west%20of%20Mount%20Vernon%2C%20IA..jpg)
+![](https://store-images.s-microsoft.com/image/apps.47128.14328552260828960.f8850629-c212-499c-899a-976d5c625d6e.760d2198-da76-4add-bd6b-5c4d2f8ba7cb)
